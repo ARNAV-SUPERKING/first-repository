@@ -1,2 +1,3 @@
-# first-repository
-this is my first git repository
+# FIRST - REPOSITORY
+This is my first git repository
+AUTHOR : ARNAV SINGH 
